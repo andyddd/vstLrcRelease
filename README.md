@@ -9,14 +9,14 @@ A vst which can display lrc and srt files
 There is a install exe file in the rar file. It is the simpler way to install the vst plugin.
 
 📌 Notes:
-- Currently Windows only.
-- If you use the installer version, you don’t need to set the path — it’s pre-configured.
-- Both folder with vst files and installer work the same. Use whichever you prefer.
+- Currently supports windows vst3, macos au, macos_vsts.
+- On windwos, if you use the installer version, you don’t need to set the path — it’s pre-configured.
 
 🛠 Uninstall:
-If you installed with the installer, use the uninstaller to remove all related VST3 files.
+For windows versions. If you installed with the installer, use the uninstaller to remove all related VST3 files.
 
 📂 Backup download link:
-https://drive.google.com/file/d/1Bi8IKQJtiaFKVw3R9nHBeJH4y4ED3KbZ/view?usp=drive_link
+https://drive.google.com/drive/folders/1QWnuE9EB18Kvo6poz2sAZPRM1L0Hkwzd?usp=sharing
+
 
 
